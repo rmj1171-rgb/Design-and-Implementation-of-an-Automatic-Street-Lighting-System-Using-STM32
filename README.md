@@ -241,7 +241,7 @@ GND  -----| GND           |
 ---
 
 ## Expected Output
-<img width="589" height="497" alt="image" src="https://github.com/user-attachments/assets/a44d20cf-2d49-464d-9ff1-9d8be34b09aa" />
+https://kommodo.ai/i/aiKS8w0hEZOWlMvO8tiW
 
 
 ### Bright Condition
